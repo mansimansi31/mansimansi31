@@ -1,17 +1,16 @@
 # Hi, I'm Mansi 👋
 
-🎓 Computer Science student at **Birmingham City University (BCU)**, graduating in 2026.  
-💻 Passionate about **web development, teaching tools, and data-driven projects**.  
-🚀 Currently building projects that combine **computer science fundamentals** with **real-world applications**.  
-
+🎓 Final-year **BSc (Hons) Computer Science** student at **Birmingham City University**  
+💻 Enthusiastic about **software engineering, web technologies, and data-driven applications**  
+🚀 Exploring **full-stack development, algorithms, and modern frameworks**  
 ---
 
 ## 🔹 About Me
-- 🌍 Based in the UK, open to **internships & graduate roles** in software engineering and edtech.  
+- 🌍 Based in the UK, open to **graduate software engineering and developer roles**.  
 - 🧑‍🏫 Experienced in **teaching computing** (via BCTSA internship).  
-- ✨ Love making **accessible, user-friendly web apps**.  
-- 📈 Exploring **data visualisation, functional programming, and gamification in learning**.  
-
+- 🧑‍💻 Interested in **system design, databases, and scalable web applications**.  
+- 🧩 Strong foundation in **algorithms, problem-solving, and functional programming**.  
+- 📚 Currently building projects with **Python, JavaScript, SQL, and React**. 
 ---
 
 ## 🔧 Tech Stack
