@@ -1,8 +1,9 @@
 # Hi, I'm Mansi 👋
 
-🎓 Final-year **BSc (Hons) Computer Science** student at **Birmingham City University**  
-💻 Enthusiastic about **software engineering, web technologies, and data-driven applications**  
-🚀 Exploring **full-stack development, algorithms, and modern frameworks**  
+🎓 Final-year BSc (Hons) Computer Science student at Birmingham City University  
+💻 Enthusiastic about **software engineering**, **web technologies**, and **data-driven applications**  
+🚀 Exploring **full-stack development**, **algorithms**, and **modern frameworks**
+
 ---
 
 ## 🔹 About Me
