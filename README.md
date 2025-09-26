@@ -15,17 +15,36 @@
 ---
 
 ## 🔧 Tech Stack
-**Languages:**  
+
+**Languages & Databases**  
 ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)  
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black)  
 ![PHP](https://img.shields.io/badge/-PHP-777BB4?logo=php&logoColor=white)  
 ![SQL](https://img.shields.io/badge/-SQL-4479A1?logo=mysql&logoColor=white)  
+![C](https://img.shields.io/badge/-C-A8B9CC?logo=c&logoColor=black)  
+![C++](https://img.shields.io/badge/-C++-00599C?logo=cplusplus&logoColor=white)  
+![Java](https://img.shields.io/badge/-Java-007396?logo=java&logoColor=white)  
 
-**Tools & Frameworks:**  
-![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)  
+**Frameworks & Libraries**  
 ![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black)  
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white)  
-![Figma](https://img.shields.io/badge/-Figma-F24E1E?logo=figma&logoColor=white)  
+![Express.js](https://img.shields.io/badge/-Express.js-000000?logo=express&logoColor=white)  
+![Tailwind CSS](https://img.shields.io/badge/-TailwindCSS-38B2AC?logo=tailwind-css&logoColor=white)  
+![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?logo=bootstrap&logoColor=white)  
+
+**Tools & Platforms**  
+![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)  
+![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)  
+![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?logo=visual-studio-code&logoColor=white)  
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white)  
+![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white)  
+![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?logo=firebase&logoColor=black)  
+
+**Other Interests**  
+![Data Visualization](https://img.shields.io/badge/-Data%20Viz-4B8BBE?logo=plotly&logoColor=white)  
+![APIs](https://img.shields.io/badge/-REST%20APIs-02569B?logo=fastapi&logoColor=white)  
+![Cloud](https://img.shields.io/badge/-Cloud-4285F4?logo=google-cloud&logoColor=white)  
+![Linux](https://img.shields.io/badge/-Linux-FCC624?logo=linux&logoColor=black)  
 
 ---
 
